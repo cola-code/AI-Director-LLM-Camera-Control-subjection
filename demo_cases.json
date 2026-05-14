@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "prompt": "拍得像悬疑片开场一样，有一点不安和压迫感",
+    "expected_actions": ["WideShot", "Push", "SuspensePreset"],
+    "target_subject": "主角A"
+  },
+  {
+    "id": 2,
+    "prompt": "先给一个全景，然后慢慢推近主角A",
+    "expected_actions": ["WideShot", "Push"],
+    "target_subject": "主角A"
+  },
+  {
+    "id": 3,
+    "prompt": "给我一个主角A的压迫感特写",
+    "expected_actions": ["CloseUp", "SuspensePreset"],
+    "target_subject": "主角A"
+  },
+  {
+    "id": 4,
+    "prompt": "从全场切到主角A，再慢慢推进",
+    "expected_actions": ["WideShot", "Cut", "Push"],
+    "target_subject": "主角A"
+  },
+  {
+    "id": 5,
+    "prompt": "拍一个平静的开场镜头",
+    "expected_actions": ["WideShot", "SlowPan"],
+    "target_subject": "全场"
+  },
+  {
+    "id": 6,
+    "prompt": "拍一个紧张追踪主角A的镜头",
+    "expected_actions": ["Track", "Push"],
+    "target_subject": "主角A"
+  }
+]

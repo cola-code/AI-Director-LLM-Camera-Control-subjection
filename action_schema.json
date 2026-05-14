@@ -1,0 +1,50 @@
+{
+  "type": "object",
+  "required": [
+    "MovementType",
+    "SubjectName",
+    "Duration",
+    "Intensity",
+    "ApplyComposition",
+    "LookAtOffsetY"
+  ],
+  "properties": {
+    "MovementType": {
+      "type": "string",
+      "description": "Camera movement or shot type.",
+      "examples": [
+        "Push",
+        "Pull",
+        "WideShot",
+        "CloseUp",
+        "Track",
+        "SuspensePreset"
+      ]
+    },
+    "SubjectName": {
+      "type": "string",
+      "description": "Target subject in the Unity scene.",
+      "examples": [
+        "主角A",
+        "主角B",
+        "全场"
+      ]
+    },
+    "Duration": {
+      "type": "number",
+      "description": "Movement duration in seconds."
+    },
+    "Intensity": {
+      "type": "number",
+      "description": "Shot strength from 0.0 to 1.0."
+    },
+    "ApplyComposition": {
+      "type": "boolean",
+      "description": "Whether to apply screen composition adjustment."
+    },
+    "LookAtOffsetY": {
+      "type": "number",
+      "description": "Vertical offset for camera look-at target."
+    }
+  }
+}
